@@ -1135,3 +1135,14 @@ footer .copyright{
 @media(max-width:768px){
   .page-header{ padding:130px 5% 50px; }
 }
+/* إصلاح قائمة الجوال */
+@media(max-width:768px){
+  html[dir="rtl"] .nav-links.open,
+  html[dir="ltr"] .nav-links.open{ transform:translateX(0); }
+
+  header.site-header.scrolled{
+    backdrop-filter:none;
+    -webkit-backdrop-filter:none;
+    background:rgba(11,10,8,.97);
+  }
+}
